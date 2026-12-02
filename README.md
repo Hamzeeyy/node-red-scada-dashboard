@@ -49,40 +49,33 @@
 
 *(Note: Follow these steps if you want to run this project on your own machine)*
 
-1. **Install Node-RED:**
-   ```bash
-   npm install -g --unsafe-perm node-red
-Start the Node-RED server:
+1. **Install Node-RED:** Open your terminal and run: `npm install -g --unsafe-perm node-red`
+2. **Start the Node-RED server:** In the same terminal, run: `node-red`
+3. **Import the Flow:** Open your browser, go to `http://localhost:1880`, click the Menu (☰), select Import, and paste the JSON code from the `flows/` folder.
+4. **View the Dashboard:** Go to `http://localhost:1880/ui` to see the live dashboard.
 
-bash
-node-red
-Import the Flow:
+---
 
-Open your browser and go to http://localhost:1880
+## 🗺️ Roadmap / Next Steps
 
-Click on the Menu (☰) in the top right corner.
+- [x] Build virtual sensor simulation (Random Data).
+- [x] Add Gauge, Chart, and Control Switch.
+- [ ] Connect to a real **Modbus TCP** simulator (e.g., Modbus Slave).
+- [ ] Integrate **Grafana** for advanced analytics.
+- [ ] Add an alarm/notification system.
 
-Select Import.
+---
 
-Copy and paste the code from the .json file located in this repository.
+## 🤝 Connect with Me
 
-Click Deploy (the red button).
+**Hamza Rasheed**  
+*Junior Building Automation & SCADA Engineer | CS & Energy Automation Background*
 
-View the Dashboard:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hamzeeyy/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Hamzeeyy)
 
-Navigate to http://localhost:1880/ui in your browser to see the live dashboard.
+---
 
-🗺️ Roadmap / Next Steps
-☑ Build virtual sensor simulation (Random Data).
-☑ Add Gauge, Chart, and Control Switch.
-□ Connect to a real Modbus TCP simulator (e.g., Modbus Slave).
-□ Integrate Grafana for advanced analytics.
-□ Add an alarm/notification system.
-🤝 Connect with Me
-Hamza Rasheed
-Junior Building Automation & SCADA Engineer | CS & Energy Automation Background
-
-https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white
-https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white
-
-<div align="center"> <i>⭐ If you found this project helpful, please give it a star!</i> </div> ```
+<div align="center">
+  <i>⭐ If you found this project helpful, please give it a star!</i>
+</div>
