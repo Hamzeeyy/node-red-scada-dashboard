@@ -60,7 +60,7 @@
 
 - [x] Build virtual sensor simulation (Random Data).
 - [x] Add Gauge, Chart, and Control Switch.
-- [ ] Connect to a real **Modbus TCP** simulator (e.g., Modbus Slave).
+- [x] Connect to a real **Modbus TCP** simulator (e.g., Modbus Slave).
 - [ ] Integrate **Grafana** for advanced analytics.
 - [ ] Add an alarm/notification system.
 
