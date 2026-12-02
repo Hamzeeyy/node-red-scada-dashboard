@@ -49,10 +49,10 @@
 
 *(Note: Follow these steps if you want to run this project on your own machine)*
 
-1. **Install Node-RED:** Open your terminal and run: `npm install -g --unsafe-perm node-red`
-2. **Start the Node-RED server:** In the same terminal, run: `node-red`
-3. **Import the Flow:** Open your browser, go to `http://localhost:1880`, click the Menu (☰), select Import, and paste the JSON code from the `flows/` folder.
-4. **View the Dashboard:** Go to `http://localhost:1880/ui` to see the live dashboard.
+1.  **Install Node-RED:** Open your terminal and run: `npm install -g --unsafe-perm node-red`
+2.  **Start the Node-RED server:** In the same terminal, run: `node-red`
+3.  **Import the Flow:** Open your browser, go to `http://localhost:1880`, click the Menu (☰), select Import, and paste the JSON code from the `flows/` folder.
+4.  **View the Dashboard:** Go to `http://localhost:1880/ui` to see the live dashboard.
 
 ---
 
