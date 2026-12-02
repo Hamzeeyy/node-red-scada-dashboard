@@ -52,3 +52,37 @@
 1. **Install Node-RED:**
    ```bash
    npm install -g --unsafe-perm node-red
+Start the Node-RED server:
+
+bash
+node-red
+Import the Flow:
+
+Open your browser and go to http://localhost:1880
+
+Click on the Menu (☰) in the top right corner.
+
+Select Import.
+
+Copy and paste the code from the .json file located in this repository.
+
+Click Deploy (the red button).
+
+View the Dashboard:
+
+Navigate to http://localhost:1880/ui in your browser to see the live dashboard.
+
+🗺️ Roadmap / Next Steps
+☑ Build virtual sensor simulation (Random Data).
+☑ Add Gauge, Chart, and Control Switch.
+□ Connect to a real Modbus TCP simulator (e.g., Modbus Slave).
+□ Integrate Grafana for advanced analytics.
+□ Add an alarm/notification system.
+🤝 Connect with Me
+Hamza Rasheed
+Junior Building Automation & SCADA Engineer | CS & Energy Automation Background
+
+https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white
+https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white
+
+<div align="center"> <i>⭐ If you found this project helpful, please give it a star!</i> </div> ```
