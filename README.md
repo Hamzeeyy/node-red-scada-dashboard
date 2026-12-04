@@ -81,7 +81,6 @@
 - [x] Implement Closed-Loop HVAC Control (27°C Alarm, 21°C Cooling Limit).
 - [x] Integrate **InfluxDB** for time-series data storage.
 - [x] Integrate **Grafana** for advanced industrial analytics.
-- [ ] Add Cloud Integration (AWS/Azure IoT).
 
 ---
 
