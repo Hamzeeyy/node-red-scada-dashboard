@@ -57,7 +57,7 @@
 
 ---
 
-## 🗺️ Roadmap / Next Steps
+## 🗺️ Roadmap
 
 - [x] Build virtual sensor simulation (Random Data).
 - [x] Add Gauge, Chart, and Control Switch.
