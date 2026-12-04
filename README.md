@@ -10,7 +10,7 @@
 <br/>
 
 **A real-time Building Automation & Energy Monitoring dashboard built with Node-RED.**
-*Simulates industrial sensors to display live temperature, historical trends, and control status.*
+*Simulates industrial sensors to display live temperature, historical trends, and closed-loop HVAC control.*
 
 </div>
 
@@ -29,8 +29,9 @@
 - 🌡️ **Live Gauge:** Displays real-time simulated temperature (°C).
 - 📈 **Trend Chart:** Visualizes historical data for performance analysis.
 - 🎛️ **Control Switch:** Simulates AC/Heating status (ON/OFF).
-- 🔌 **Industrial Protocol Ready:** Designed to be easily connected to Modbus/BACnet simulators.
-- 🎨 **Responsive UI:** Clean and modern dashboard interface.
+- 🔌 **Modbus TCP Integration:** Reads and writes data using FC3 & FC6 protocols.
+- 🚨 **Dynamic Alarm System:** Triggers a UI alert when temperature exceeds 27°C.
+- ❄️ **Closed-Loop HVAC Control:** Simulates auto-cooling until it reaches the 21°C efficiency limit.
 
 ---
 
@@ -40,7 +41,7 @@
 | :--- | :--- |
 | **Platform** | Node.js, Node-RED |
 | **UI Framework** | Node-RED Dashboard (Angular) |
-| **Protocols** | Modbus (Planned), HTTP |
+| **Protocols** | Modbus TCP |
 | **Version Control** | Git, GitHub |
 
 ---
@@ -60,9 +61,11 @@
 
 - [x] Build virtual sensor simulation (Random Data).
 - [x] Add Gauge, Chart, and Control Switch.
-- [x] Connect to a real **Modbus TCP** simulator (e.g., Modbus Slave).
+- [x] Connect to a real **Modbus TCP** simulator (Server/Client).
+- [x] Add an alarm/notification system.
+- [x] Implement Closed-Loop HVAC Control with Finnish standards (27°C Alarm, 21°C Cooling Limit).
 - [ ] Integrate **Grafana** for advanced analytics.
-- [ ] Add an alarm/notification system.
+- [ ] Add Cloud Integration (AWS/Azure IoT).
 
 ---
 
