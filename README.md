@@ -3,35 +3,41 @@
 # 🏢 Virtual SCADA Dashboard for Smart Building
 
 ![Node-RED](https://img.shields.io/badge/Node--RED-v5.0.10-8F0000?style=for-the-badge&logo=node-red&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![SCADA](https://img.shields.io/badge/SCADA-Simulation-blue?style=for-the-badge)
-![Energy](https://img.shields.io/badge/Energy-Management-green?style=for-the-badge)
+![InfluxDB](https://img.shields.io/badge/InfluxDB-22ADF6?style=for-the-badge&logo=influxdb&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
+![Modbus](https://img.shields.io/badge/Modbus_TCP-Implemented-blue?style=for-the-badge)
 
 <br/>
 
-**A real-time Building Automation & Energy Monitoring dashboard built with Node-RED.**
-*Simulates industrial sensors to display live temperature, historical trends, and closed-loop HVAC control.*
+**A real-time Building Automation & Energy Monitoring system built with Node-RED, InfluxDB, and Grafana.**
+*Simulates industrial sensors, implements closed-loop HVAC control, stores time-series data, and visualizes it on advanced Grafana dashboards.*
 
 </div>
 
 ---
 
-## 📸 Dashboard Preview
+## 📸 Dashboard Previews
 
+**Node-RED SCADA Dashboard:**
 <div align="center">
   <img src="scada-dashboard.PNG" alt="SCADA Dashboard Preview" width="850"/>
+</div>
+
+**Grafana Analytics Dashboard:**
+<div align="center">
+  <img src="grafana-dashboard.png" alt="Grafana Dashboard" width="850"/>
 </div>
 
 ---
 
 ## 🚀 Key Features
 
-- 🌡️ **Live Gauge:** Displays real-time simulated temperature (°C).
-- 📈 **Trend Chart:** Visualizes historical data for performance analysis.
-- 🎛️ **Control Switch:** Simulates AC/Heating status (ON/OFF).
-- 🔌 **Modbus TCP Integration:** Reads and writes data using FC3 & FC6 protocols.
+- 🌡️ **Live Gauge & Trend Chart:** Displays real-time temperature and historical data.
+- 🔌 **Modbus TCP Integration:** Full Client/Server setup using FC3 & FC6 protocols.
 - 🚨 **Dynamic Alarm System:** Triggers a UI alert when temperature exceeds 27°C.
 - ❄️ **Closed-Loop HVAC Control:** Simulates auto-cooling until it reaches the 21°C efficiency limit.
+- 💾 **Time-Series Database:** Logs all Modbus data into **InfluxDB**.
+- 📊 **Advanced Visualization:** Connects InfluxDB to **Grafana** for professional industrial monitoring.
 
 ---
 
@@ -40,9 +46,19 @@
 | Category | Tools & Technologies |
 | :--- | :--- |
 | **Platform** | Node.js, Node-RED |
-| **UI Framework** | Node-RED Dashboard (Angular) |
 | **Protocols** | Modbus TCP |
+| **Database** | InfluxDB (v2 - Flux) |
+| **Visualization** | Grafana, Node-RED Dashboard |
 | **Version Control** | Git, GitHub |
+
+---
+
+## ⚙️ Architecture Data Flow
+
+1. **Data Generation:** Node-RED acts as a Modbus Server & Client.
+2. **Logic:** Node-RED processes the temperature, manages HVAC cooling, and triggers alarms.
+3. **Storage:** Node-RED pushes the data into an InfluxDB bucket (`scada_data`).
+4. **Visualization:** Grafana queries InfluxDB using Flux language to display Time-Series and Gauge panels.
 
 ---
 
@@ -57,14 +73,14 @@
 
 ---
 
-## 🗺️ Roadmap
+## 🗺️ Roadmap / Next Steps
 
-- [x] Build virtual sensor simulation (Random Data).
-- [x] Add Gauge, Chart, and Control Switch.
+- [x] Build virtual sensor simulation.
 - [x] Connect to a real **Modbus TCP** simulator (Server/Client).
 - [x] Add an alarm/notification system.
-- [x] Implement Closed-Loop HVAC Control with Finnish standards (27°C Alarm, 21°C Cooling Limit).
-- [ ] Integrate **Grafana** for advanced analytics.
+- [x] Implement Closed-Loop HVAC Control (27°C Alarm, 21°C Cooling Limit).
+- [x] Integrate **InfluxDB** for time-series data storage.
+- [x] Integrate **Grafana** for advanced industrial analytics.
 - [ ] Add Cloud Integration (AWS/Azure IoT).
 
 ---
