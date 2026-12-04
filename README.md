@@ -25,7 +25,7 @@
 
 **Grafana Analytics Dashboard:**
 <div align="center">
-  <img src="grafana-dashboard.png" alt="Grafana Dashboard" width="850"/>
+  <img src="grafana-dashboard.PNG" alt="Grafana Dashboard" width="850"/>
 </div>
 
 ---
